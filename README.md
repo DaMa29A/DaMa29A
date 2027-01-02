@@ -1,13 +1,13 @@
 
 <h1 align="center" style="color:#8A2BE2;">🌘 DaMa29A 🌑</h1>
-<h3 align="center"><span>Master's degree student in <span style="color:#9E77C9;">Computer Science</span></span></h3>
+<h3 align="center"><span><span style="color:#9E77C9;">AI Engineer</span></span></h3>
 
 
 
 <h1></h1>
 <h3>Connect with me</h3>
 <div align="left">
-  <a href="www.linkedin.com/in/marica-d-alfons" target="_blank">
+  <a href="www.linkedin.com/in/marica-d-alfonso" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="40" height="40" alt="linkedin logo"  />
   </a>
 </div>
